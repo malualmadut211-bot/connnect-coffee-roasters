@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connect Coffee Roasters Juba</title>
+    <meta name="description" content="Experience the finest specialty coffee in Juba, South Sudan. Roasted to perfection, brewed with passion.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-[#FDFBF7] text-[#2C1A11] font-sans">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-[#FDFBF7]/90 backdrop-blur-md border-b border-[#2C1A11]/10 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-2 group">
+                    <div class="p-2 bg-[#2C1A11] rounded-full group-hover:bg-[#D98E2E] transition-colors duration-300">
+                        <i data-lucide="coffee" class="h-6 w-6 text-[#FDFBF7]"></i>
+                    </div>
+                    <span class="font-serif text-xl font-bold text-[#2C1A11] tracking-wide">
+                        Connect Coffee Roasters
+                    </span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-sm font-medium text-[#D98E2E] border-b-2 border-[#D98E2E] uppercase tracking-widest">Home</a>
+                    <a href="menu.html" class="text-sm font-medium text-[#2C1A11]/70 hover:text-[#2C1A11] transition-colors duration-200 uppercase tracking-widest">Menu</a>
+                    <a href="about.html" class="text-sm font-medium text-[#2C1A11]/70 hover:text-[#2C1A11] transition-colors duration-200 uppercase tracking-widest">About</a>
+                    <a href="contact.html" class="text-sm font-medium text-[#2C1A11]/70 hover:text-[#2C1A11] transition-colors duration-200 uppercase tracking-widest">Contact</a>
+                    
+                    <div class="flex flex-col items-center group">
+                        <a href="tel:+211920389999" class="bg-[#2C1A11] text-[#FDFBF7] px-6 py-2 rounded-full font-medium hover:bg-[#D98E2E] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                            Order Now
+                        </a>
+                        <a href="tel:+211920389999" class="text-[10px] font-bold text-[#2C1A11] mt-1 tracking-wider hover:text-[#D98E2E] transition-colors">
+                            +211 920 389 999
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-[#2C1A11] hover:text-[#D98E2E] focus:outline-none p-2">
+                        <i data-lucide="menu" class="h-7 w-7"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#FDFBF7] border-b border-[#2C1A11]/10">
+            <div class="px-4 pt-2 pb-6 space-y-2 shadow-inner">
+                <a href="index.html" class="block px-3 py-3 rounded-md text-base font-medium bg-[#2C1A11]/5 text-[#D98E2E]">Home</a>
+                <a href="menu.html" class="block px-3 py-3 rounded-md text-base font-medium text-[#2C1A11]/80 hover:bg-[#2C1A11]/5 hover:text-[#2C1A11]">Menu</a>
+                <a href="about.html" class="block px-3 py-3 rounded-md text-base font-medium text-[#2C1A11]/80 hover:bg-[#2C1A11]/5 hover:text-[#2C1A11]">About</a>
+                <a href="contact.html" class="block px-3 py-3 rounded-md text-base font-medium text-[#2C1A11]/80 hover:bg-[#2C1A11]/5 hover:text-[#2C1A11]">Contact</a>
+                <div class="pt-4 flex flex-col items-center">
+                    <a href="tel:+211920389999" class="block w-full text-center bg-[#2C1A11] text-[#FDFBF7] px-4 py-3 rounded-md font-bold hover:bg-[#D98E2E] transition-colors">
+                        Order Now
+                    </a>
+                    <a href="tel:+211920389999" class="text-sm font-bold text-[#2C1A11] mt-2 tracking-wider hover:text-[#D98E2E] transition-colors">
+                        +211 920 389 999
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden coffee-pattern min-h-[90vh] flex items-center">
+        <!-- Decorative Blur -->
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-[#D98E2E]/10 blur-3xl -z-10 rounded-l-full translate-x-1/4"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-12 md:py-0">
+            <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-12 lg:gap-20">
+                
+                <!-- Text Content -->
+                <div class="flex-1 space-y-8 text-center md:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-[#2C1A11]/5 px-4 py-2 rounded-full">
+                        <span class="w-2 h-2 bg-[#D98E2E] rounded-full animate-pulse"></span>
+                        <span class="text-xs font-bold tracking-widest text-[#2C1A11] uppercase">Open Daily til 7:00 PM</span>
+                    </div>
+                    
+                    <h1 class="font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-[#2C1A11] leading-tight">
+                        Crafted Coffee. <br />
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#D98E2E] to-[#8D5524]">
+                            Roasted to Perfection.
+                        </span>
+                    </h1>
+                    
+                    <p class="text-lg text-[#5D4037] max-w-lg mx-auto md:mx-0 leading-relaxed">
+                        Experience the heart of Juba's coffee culture. From our signature roasts to our welcoming atmosphere, every cup connects you to something special.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
+                        <a href="menu.html" class="w-full sm:w-auto px-8 py-4 bg-[#2C1A11] text-[#FDFBF7] rounded-full font-bold shadow-xl hover:shadow-2xl hover:bg-[#D98E2E] transition-all transform hover:-translate-y-1 flex items-center justify-center space-x-2">
+                            <span>View Full Menu</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="contact.html" class="w-full sm:w-auto px-8 py-4 bg-white border-2 border-[#2C1A11]/10 text-[#2C1A11] rounded-full font-bold hover:border-[#2C1A11] transition-all flex items-center justify-center space-x-2">
+                            <span>Get Directions</span>
+                            <i data-lucide="map-pin" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="pt-8 flex items-center justify-center md:justify-start space-x-8">
+                        <div>
+                            <p class="text-3xl font-serif font-bold text-[#2C1A11]">4.6</p>
+                            <div class="flex text-[#D98E2E]">
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                            <p class="text-xs text-[#5D4037]">Google Rating</p>
+                        </div>
+                        <div class="w-px h-12 bg-[#2C1A11]/10"></div>
+                        <div>
+                            <p class="text-3xl font-serif font-bold text-[#2C1A11]">100+</p>
+                            <p class="text-xs text-[#5D4037]">Daily Visitors</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="flex-1 relative w-full max-w-lg md:max-w-none">
+                    <!-- Main floating card -->
+                    <div class="relative bg-[#2C1A11] rounded-[2.5rem] p-8 md:p-12 shadow-2xl overflow-visible text-[#FDFBF7] mt-10 md:mt-0 transform rotate-1 hover:rotate-0 transition-transform duration-500">
+                       <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-[#D98E2E]/20 rounded-full blur-2xl"></div>
+                       
+                       <div class="relative z-10 flex flex-col items-center">
+                          <h3 class="font-serif text-3xl mb-2 text-[#D98E2E]">Signature Brew</h3>
+                          <p class="text-sm opacity-80 mb-6 uppercase tracking-widest">Connect Special</p>
+                          
+                          <!-- Floating Image -->
+                          <div class="relative w-64 h-64 md:w-80 md:h-80 -my-10 transform hover:scale-105 transition-transform duration-500 drop-shadow-2xl">
+                            <img 
+                              src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/fc0b9b8c19bbe86f1c88ff0a8b3da29e909dc8ae/hero.jpg.png" 
+                              alt="Signature Coffee" 
+                              class="w-full h-full object-contain drop-shadow-2xl"
+                              style="filter: drop-shadow(0px 20px 30px rgba(0,0,0,0.5))"
+                            />
+                          </div>
+                          
+                          <div class="mt-8 flex justify-end items-center w-full border-t border-white/10 pt-6">
+                            <button class="bg-[#D98E2E] p-4 rounded-full text-[#2C1A11] hover:bg-white transition-colors shadow-lg">
+                              <i data-lucide="arrow-right" class="w-6 h-6"></i>
+                            </button>
+                          </div>
+                       </div>
+                    </div>
+
+                    <!-- Floating small card -->
+                    <div class="absolute -bottom-8 -left-8 md:bottom-12 md:-left-12 bg-[#FDFBF7] p-4 rounded-2xl shadow-xl flex items-center space-x-4 max-w-xs animate-bounce" style="animation-duration: 3s">
+                      <div class="bg-[#D98E2E]/10 p-3 rounded-full">
+                        <i data-lucide="coffee" class="w-6 h-6 text-[#D98E2E]"></i>
+                      </div>
+                      <div>
+                        <p class="font-bold text-[#2C1A11]">Freshly Roasted</p>
+                        <p class="text-xs text-[#5D4037]">Small batch beans</p>
+                      </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collapsible Menu Section -->
+    <section class="py-20 bg-[#FDFBF7]" id="menu-section">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="flex justify-center mb-4">
+                   <i data-lucide="coffee" class="w-8 h-8 text-[#D98E2E]"></i>
+                </div>
+                <h2 class="font-serif text-4xl font-bold text-[#2C1A11] mb-4">Full Menu</h2>
+                <div class="w-20 h-1 bg-[#D98E2E] mx-auto rounded-full mb-6"></div>
+                <p class="text-[#5D4037] italic">Explore our wide selection of freshly prepared items.</p>
+            </div>
+
+            <!-- Menu Container (Populated via JS in a real app, but static here for requirements) -->
+            <div class="space-y-4" id="accordion-container">
+                <!-- Breakfast Menu -->
+                <div class="menu-item border border-[#2C1A11]/10 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                    <button class="menu-trigger w-full flex justify-between items-center p-6 text-left transition-colors duration-300 bg-[#2C1A11] text-[#FDFBF7]">
+                        <h3 class="font-serif text-xl font-bold uppercase tracking-wide">Breakfast Menu</h3>
+                        <i data-lucide="chevron-up" class="w-6 h-6 text-[#D98E2E] icon-state"></i>
+                    </button>
+                    <div class="menu-content transition-all duration-500 ease-in-out overflow-hidden max-h-[1000px] opacity-100">
+                        <div class="p-6 md:p-8 border-t border-[#2C1A11]/5 bg-[#FDFBF7]/50 space-y-6">
+                            <div class="group">
+                                <div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Classic French Toast</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$7</span></div></div>
+                                <p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">2 slice french toast soaked in eggs, grilled to golden brown served on a bed of sausages, bacon & eggs.</p>
+                            </div>
+                            <div class="group">
+                                <div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Spinach Omellete</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$7</span></div></div>
+                                <p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Fresh spinach leaves with eggs garnished with black olive & Mushroom. Served with Maple Syrup</p>
+                            </div>
+                             <div class="group">
+                                <div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Fruity Pancake</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$7</span></div></div>
+                                <p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">3 piece pancake topped with granola & seasonal fruits. Served with Maple Syrup</p>
+                            </div>
+                             <div class="group">
+                                <div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Fruity Waffle</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$7</span></div></div>
+                                <p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Warm & fluffy crisp waffle with fresh blueberries & bananas. Served with honey & Maple Syrup</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Croissant Sandwiches -->
+                <div class="menu-item border border-[#2C1A11]/10 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                    <button class="menu-trigger w-full flex justify-between items-center p-6 text-left transition-colors duration-300 bg-white text-[#2C1A11] hover:bg-[#FDFBF7]">
+                        <h3 class="font-serif text-xl font-bold uppercase tracking-wide">Croissant Sandwiches</h3>
+                        <i data-lucide="chevron-down" class="w-6 h-6 text-[#D98E2E] icon-state"></i>
+                    </button>
+                    <div class="menu-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                        <div class="p-6 md:p-8 border-t border-[#2C1A11]/5 bg-[#FDFBF7]/50 space-y-6">
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Ham & Cheese Sandwich</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$6</span></div></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Ham & Cheddar Cheese</p></div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Onion Rings & Cado</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$5</span></div></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Delicious onion rings and avocado</p></div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Egg Mayo Sandwich</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$5</span></div></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Egg Mayonaise, Celery, Carrots</p></div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Chicken Curry Sandwich</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$5</span></div></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Chicken Curry, Lettuce, Tomatoes</p></div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Club Sandwich</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$7</span></div></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Ham & Cheddar Cheese, Lettuce, Onion and tomatoes</p></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coffee -->
+                <div class="menu-item border border-[#2C1A11]/10 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                    <button class="menu-trigger w-full flex justify-between items-center p-6 text-left transition-colors duration-300 bg-white text-[#2C1A11] hover:bg-[#FDFBF7]">
+                        <h3 class="font-serif text-xl font-bold uppercase tracking-wide">Coffee</h3>
+                        <i data-lucide="chevron-down" class="w-6 h-6 text-[#D98E2E] icon-state"></i>
+                    </button>
+                    <div class="menu-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                        <div class="p-6 md:p-8 border-t border-[#2C1A11]/5 bg-[#FDFBF7]/50">
+                            <div class="mb-6 p-4 bg-[#D98E2E]/10 rounded-lg border border-[#D98E2E]/20 text-[#5D4037] text-sm text-center font-medium italic">
+                                ROMEO Blend: Strong Flavor (100% Kenya) | JULIET Blend: Mid Flavor (50% Kenya, 50% Ethiopia)
+                            </div>
+                            <div class="w-full">
+                                <div class="grid grid-cols-3 gap-4 mb-4 pb-2 border-b-2 border-[#2C1A11]/10 font-bold text-[#2C1A11] text-sm uppercase tracking-wider">
+                                    <div class="col-span-1">Item</div>
+                                    <div class="text-right text-[#D98E2E]">HOT</div>
+                                    <div class="text-right text-[#5D4037]">ICED</div>
+                                </div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Long Black</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Short Latte</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Americana</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Cafe Latte</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Cappucino</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Vanilla Latte</div><div class="text-right font-medium text-[#D98E2E]">$4.00</div><div class="text-right font-medium text-[#5D4037]">$5.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Halzenut Latte</div><div class="text-right font-medium text-[#D98E2E]">$4.00</div><div class="text-right font-medium text-[#5D4037]">$5.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Cafe Mocha</div><div class="text-right font-medium text-[#D98E2E]">$5.00</div><div class="text-right font-medium text-[#5D4037]">$6.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Caramel Macchiato</div><div class="text-right font-medium text-[#D98E2E]">$5.00</div><div class="text-right font-medium text-[#5D4037]">$6.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Espresso</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Espresso Macchiato</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Hot Chocolate</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Kalita</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Chemex</div><div class="text-right font-medium text-[#D98E2E]">$4.00</div><div class="text-right font-medium text-[#5D4037]">$5.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">French Press</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Espropress</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                                <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Café Kilimanjaro</div><div class="text-right font-medium text-[#D98E2E]">$5.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tea -->
+                <div class="menu-item border border-[#2C1A11]/10 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                    <button class="menu-trigger w-full flex justify-between items-center p-6 text-left transition-colors duration-300 bg-white text-[#2C1A11] hover:bg-[#FDFBF7]">
+                        <h3 class="font-serif text-xl font-bold uppercase tracking-wide">Tea</h3>
+                        <i data-lucide="chevron-down" class="w-6 h-6 text-[#D98E2E] icon-state"></i>
+                    </button>
+                    <div class="menu-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                         <div class="p-6 md:p-8 border-t border-[#2C1A11]/5 bg-[#FDFBF7]/50 w-full">
+                            <div class="grid grid-cols-3 gap-4 mb-4 pb-2 border-b-2 border-[#2C1A11]/10 font-bold text-[#2C1A11] text-sm uppercase tracking-wider">
+                                <div class="col-span-1">Item</div>
+                                <div class="text-right text-[#D98E2E]">HOT</div>
+                                <div class="text-right text-[#5D4037]">ICED</div>
+                            </div>
+                            <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Mixed Tea</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                            <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Hot Masala Tea</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                            <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Hot Chamomile</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                            <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Hot Rooibos</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                            <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Hot Paper Mint</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                            <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Black Tea</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$3.00</div></div>
+                            <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Hot Green Tea</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                            <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Lemon Ginger</div><div class="text-right font-medium text-[#D98E2E]">$3.00</div><div class="text-right font-medium text-[#5D4037]">$4.00</div></div>
+                            <div class="grid grid-cols-3 gap-4 py-3 border-b border-[#2C1A11]/5"><div class="font-bold text-[#2C1A11]">Milk</div><div class="text-right font-medium text-[#D98E2E]">$2.00</div><div class="text-right font-medium text-[#5D4037]">$2.00</div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ice Cream -->
+                <div class="menu-item border border-[#2C1A11]/10 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                     <button class="menu-trigger w-full flex justify-between items-center p-6 text-left transition-colors duration-300 bg-white text-[#2C1A11] hover:bg-[#FDFBF7]">
+                        <h3 class="font-serif text-xl font-bold uppercase tracking-wide">Ice Cream</h3>
+                        <i data-lucide="chevron-down" class="w-6 h-6 text-[#D98E2E] icon-state"></i>
+                    </button>
+                    <div class="menu-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                        <div class="p-6 md:p-8 border-t border-[#2C1A11]/5 bg-[#FDFBF7]/50 space-y-6">
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Almond Strawberry Affogato</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$5.00</span></div></div></div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Almond Chocolate Affogato</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$5.00</span></div></div></div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Almond Vanilla Affogato</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$5.00</span></div></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slushes -->
+                 <div class="menu-item border border-[#2C1A11]/10 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                     <button class="menu-trigger w-full flex justify-between items-center p-6 text-left transition-colors duration-300 bg-white text-[#2C1A11] hover:bg-[#FDFBF7]">
+                        <h3 class="font-serif text-xl font-bold uppercase tracking-wide">Slushes</h3>
+                        <i data-lucide="chevron-down" class="w-6 h-6 text-[#D98E2E] icon-state"></i>
+                    </button>
+                    <div class="menu-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                        <div class="p-6 md:p-8 border-t border-[#2C1A11]/5 bg-[#FDFBF7]/50">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4">
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Mixedberry Slush</span><span class="font-bold text-[#D98E2E]">$3.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Blueberry Slush</span><span class="font-bold text-[#D98E2E]">$3.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Raspberry Slush</span><span class="font-bold text-[#D98E2E]">$3.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Lemon Slush</span><span class="font-bold text-[#D98E2E]">$3.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Melon Slush</span><span class="font-bold text-[#D98E2E]">$3.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Mango Slush</span><span class="font-bold text-[#D98E2E]">$3.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Strawberry Slush</span><span class="font-bold text-[#D98E2E]">$3.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Apple Slush</span><span class="font-bold text-[#D98E2E]">$3.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Passion Slush</span><span class="font-bold text-[#D98E2E]">$3.00</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Salads -->
+                 <div class="menu-item border border-[#2C1A11]/10 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                    <button class="menu-trigger w-full flex justify-between items-center p-6 text-left transition-colors duration-300 bg-white text-[#2C1A11] hover:bg-[#FDFBF7]">
+                        <h3 class="font-serif text-xl font-bold uppercase tracking-wide">Salads</h3>
+                        <i data-lucide="chevron-down" class="w-6 h-6 text-[#D98E2E] icon-state"></i>
+                    </button>
+                    <div class="menu-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                        <div class="p-6 md:p-8 border-t border-[#2C1A11]/5 bg-[#FDFBF7]/50 space-y-6">
+                             <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Thai Beef Salad</h4></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Tender grilled beef Thai spices served on a bed of freshly cut onion and tomatoes, grated carrots.</p></div>
+                             <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Orange Chicken Salad</h4></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Orange infused chicken strips served on a bed of freshly cut assorted lettuce, topped with fresh beets, orange slices, roasted cherry tomatoes and CASHEW NUTS. Served with Sweet Mustard dressing.</p></div>
+                             <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Green Salad</h4></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">A blend of freshly cut lettuce and ripe tomatoes topped with onions, English cucumber, avocado, crumbled ricotta cheese, red apples and candied CASHEW NUTS. Served with Sweet Mustard dressing.</p></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sandwiches -->
+                 <div class="menu-item border border-[#2C1A11]/10 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                    <button class="menu-trigger w-full flex justify-between items-center p-6 text-left transition-colors duration-300 bg-white text-[#2C1A11] hover:bg-[#FDFBF7]">
+                        <h3 class="font-serif text-xl font-bold uppercase tracking-wide">Sandwiches</h3>
+                        <i data-lucide="chevron-down" class="w-6 h-6 text-[#D98E2E] icon-state"></i>
+                    </button>
+                    <div class="menu-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                        <div class="p-6 md:p-8 border-t border-[#2C1A11]/5 bg-[#FDFBF7]/50 space-y-6">
+                             <div class="mb-6 p-4 bg-[#D98E2E]/10 rounded-lg border border-[#D98E2E]/20 text-[#5D4037] text-sm text-center font-medium italic">Served with a side of green salad</div>
+                             <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Grilled Chicken Panini</h4></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Grilled chicken, ripe tomatoes, sundried tomatoes, cheddar and mozzarella cheese. Butter spread.</p></div>
+                             <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Double Cheese Beef Panini</h4></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Tender grilled beef fillet, caramelised onions, kachumbari, pili pili, cheddar and mozzrella cheese.</p></div>
+                             <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Roasted Veg Panini</h4></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Roasted carrots, onions, zucchini, cheddar and mozzarella cheese, Basil pesto spread.</p></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wraps -->
+                 <div class="menu-item border border-[#2C1A11]/10 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                    <button class="menu-trigger w-full flex justify-between items-center p-6 text-left transition-colors duration-300 bg-white text-[#2C1A11] hover:bg-[#FDFBF7]">
+                        <h3 class="font-serif text-xl font-bold uppercase tracking-wide">Wraps</h3>
+                        <i data-lucide="chevron-down" class="w-6 h-6 text-[#D98E2E] icon-state"></i>
+                    </button>
+                    <div class="menu-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                        <div class="p-6 md:p-8 border-t border-[#2C1A11]/5 bg-[#FDFBF7]/50 space-y-6">
+                            <div class="mb-6 p-4 bg-[#D98E2E]/10 rounded-lg border border-[#D98E2E]/20 text-[#5D4037] text-sm text-center font-medium italic">Served with a side of green salad.</div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Thai Beef Wrap</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$5 / $4</span></div></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Tender grilled beef strips, lettuce, avocado, spicy tomato salsa.</p></div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Grilled Chicken Wrap</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$5</span></div></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Grilled chicken strips, lettuce, avocado, and roasted peppers.</p></div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Mozzarella and Avocado Wrap</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$5</span></div></div><p class="text-[#5D4037]/80 text-sm leading-relaxed max-w-2xl">Lettuce topped with Mozzarella cheese, English cucumber, avocado and spicy tomato.</p></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cold Beverages -->
+                 <div class="menu-item border border-[#2C1A11]/10 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                    <button class="menu-trigger w-full flex justify-between items-center p-6 text-left transition-colors duration-300 bg-white text-[#2C1A11] hover:bg-[#FDFBF7]">
+                        <h3 class="font-serif text-xl font-bold uppercase tracking-wide">Cold Beverages & Smoothies</h3>
+                        <i data-lucide="chevron-down" class="w-6 h-6 text-[#D98E2E] icon-state"></i>
+                    </button>
+                    <div class="menu-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                        <div class="p-6 md:p-8 border-t border-[#2C1A11]/5 bg-[#FDFBF7]/50">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4">
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Espresso Milkshake</span><span class="font-bold text-[#D98E2E]">$6.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Strawberry Milkshake</span><span class="font-bold text-[#D98E2E]">$6.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Chocolate Milkshake</span><span class="font-bold text-[#D98E2E]">$6.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Mango Milkshake</span><span class="font-bold text-[#D98E2E]">$6.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Vanilla Milkshake</span><span class="font-bold text-[#D98E2E]">$6.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Blueberry Milkshake</span><span class="font-bold text-[#D98E2E]">$6.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Mixed fruit smoothie</span><span class="font-bold text-[#D98E2E]">$5.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Blueberry smoothie</span><span class="font-bold text-[#D98E2E]">$5.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Raspberry Smoothie</span><span class="font-bold text-[#D98E2E]">$5.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Straw Berry Smoothie</span><span class="font-bold text-[#D98E2E]">$5.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Mango Smoothie</span><span class="font-bold text-[#D98E2E]">$5.00</span></div>
+                                <div class="flex justify-between items-center py-2 border-b border-dashed border-[#2C1A11]/10"><span class="text-[#2C1A11] font-medium">Mango Passion Smoothie</span><span class="font-bold text-[#D98E2E]">$5.00</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Juices -->
+                <div class="menu-item border border-[#2C1A11]/10 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                    <button class="menu-trigger w-full flex justify-between items-center p-6 text-left transition-colors duration-300 bg-white text-[#2C1A11] hover:bg-[#FDFBF7]">
+                        <h3 class="font-serif text-xl font-bold uppercase tracking-wide">Juices</h3>
+                        <i data-lucide="chevron-down" class="w-6 h-6 text-[#D98E2E] icon-state"></i>
+                    </button>
+                    <div class="menu-content transition-all duration-500 ease-in-out overflow-hidden max-h-0 opacity-0">
+                        <div class="p-6 md:p-8 border-t border-[#2C1A11]/5 bg-[#FDFBF7]/50 space-y-6">
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Apple carrot orange</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$6.00</span></div></div></div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Orange Grapefruit ade</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$5.00</span></div></div></div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Grape Vitamin</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$4.00</span></div></div></div>
+                            <div class="group"><div class="flex justify-between items-baseline mb-1"><h4 class="font-bold text-[#2C1A11] text-lg">Grape fruit ade</h4><div class="flex-shrink-0 ml-4"><span class="font-bold text-[#2C1A11] bg-[#F5E6D3] px-3 py-1 rounded-full text-sm">$5.00</span></div></div></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-[#2C1A11] mb-4">Why Choose Connect Coffee?</h2>
+                <div class="w-20 h-1 bg-[#D98E2E] mx-auto rounded-full"></div>
+                <p class="mt-4 text-[#5D4037] max-w-2xl mx-auto">
+                    More than just coffee, we provide a space for connection, productivity, and relaxation.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="group p-8 rounded-2xl bg-[#FDFBF7] border border-[#2C1A11]/5 hover:border-[#D98E2E]/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-[#2C1A11] rounded-2xl flex items-center justify-center text-[#D98E2E] mb-6 group-hover:bg-[#D98E2E] group-hover:text-[#2C1A11] transition-colors duration-300">
+                        <i data-lucide="coffee" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-[#2C1A11] mb-3">Dine-in & Takeout</h3>
+                    <p class="text-[#5D4037] text-sm leading-relaxed">Relax in our cozy lounge or grab your brew to go.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="group p-8 rounded-2xl bg-[#FDFBF7] border border-[#2C1A11]/5 hover:border-[#D98E2E]/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-[#2C1A11] rounded-2xl flex items-center justify-center text-[#D98E2E] mb-6 group-hover:bg-[#D98E2E] group-hover:text-[#2C1A11] transition-colors duration-300">
+                        <i data-lucide="wifi" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-[#2C1A11] mb-3">Free Wi-Fi</h3>
+                    <p class="text-[#5D4037] text-sm leading-relaxed">High-speed internet perfect for remote work.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="group p-8 rounded-2xl bg-[#FDFBF7] border border-[#2C1A11]/5 hover:border-[#D98E2E]/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-[#2C1A11] rounded-2xl flex items-center justify-center text-[#D98E2E] mb-6 group-hover:bg-[#D98E2E] group-hover:text-[#2C1A11] transition-colors duration-300">
+                        <i data-lucide="car" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-[#2C1A11] mb-3">Free Parking</h3>
+                    <p class="text-[#5D4037] text-sm leading-relaxed">Ample parking space for a hassle-free visit.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="group p-8 rounded-2xl bg-[#FDFBF7] border border-[#2C1A11]/5 hover:border-[#D98E2E]/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-[#2C1A11] rounded-2xl flex items-center justify-center text-[#D98E2E] mb-6 group-hover:bg-[#D98E2E] group-hover:text-[#2C1A11] transition-colors duration-300">
+                        <i data-lucide="smartphone" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-[#2C1A11] mb-3">Mobile Payment</h3>
+                    <p class="text-[#5D4037] text-sm leading-relaxed">Accepts NFC, Mobile Money, and Cards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Short About Section -->
+    <section class="py-20 bg-[#F5E6D3]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1 relative">
+                    <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500">
+                        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=1000&auto=format&fit=crop" alt="Coffee Shop Interior" class="w-full h-auto object-cover" />
+                    </div>
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full border-4 border-[#2C1A11] rounded-3xl -z-0 transform -rotate-3"></div>
+                </div>
+                <div class="flex-1 space-y-6">
+                    <h2 class="font-serif text-4xl font-bold text-[#2C1A11]">A Place to Connect</h2>
+                    <p class="text-[#5D4037] text-lg leading-relaxed">
+                        Located in the bustling Goshen House, Connect Coffee Roasters is more than just a cafe. It's a sanctuary for coffee lovers in Juba. We believe in the power of a great cup to bring people together.
+                    </p>
+                    <p class="text-[#5D4037] text-lg leading-relaxed">
+                        Whether you're here for a quick morning pick-me-up or a relaxed afternoon meeting, our team is dedicated to serving you with warmth and professionalism.
+                    </p>
+                    <a href="about.html" class="inline-block border-b-2 border-[#D98E2E] text-[#2C1A11] font-bold pb-1 hover:text-[#D98E2E] transition-colors">
+                        Read Our Story
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-[#D98E2E] font-bold tracking-widest uppercase text-sm">Testimonials</span>
+                <h2 class="font-serif text-4xl font-bold text-[#2C1A11] mt-2">What Our Guests Say</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-[#FDFBF7] p-8 rounded-2xl shadow-sm border border-[#2C1A11]/5 flex flex-col">
+                    <div class="flex text-[#D98E2E] mb-4">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <i data-lucide="quote" class="w-10 h-10 text-[#2C1A11]/10 mb-4"></i>
+                    <p class="text-[#5D4037] italic mb-6 flex-grow">"Best coffee in Juba! The atmosphere is perfect for working or meeting friends. The staff is incredibly professional."</p>
+                    <div class="mt-auto">
+                        <p class="font-bold text-[#2C1A11]">Sarah M.</p>
+                        <p class="text-xs text-[#5D4037]/60">2 weeks ago</p>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="bg-[#FDFBF7] p-8 rounded-2xl shadow-sm border border-[#2C1A11]/5 flex flex-col">
+                    <div class="flex text-[#D98E2E] mb-4">
+                         <i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <i data-lucide="quote" class="w-10 h-10 text-[#2C1A11]/10 mb-4"></i>
+                    <p class="text-[#5D4037] italic mb-6 flex-grow">"A hidden gem in Goshen House. The roast quality is top-tier and the internet is fast. Love the Pour-Over!"</p>
+                    <div class="mt-auto">
+                        <p class="font-bold text-[#2C1A11]">James D.</p>
+                        <p class="text-xs text-[#5D4037]/60">1 month ago</p>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="bg-[#FDFBF7] p-8 rounded-2xl shadow-sm border border-[#2C1A11]/5 flex flex-col">
+                    <div class="flex text-[#D98E2E] mb-4">
+                         <i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 text-[#D98E2E]/20"></i>
+                    </div>
+                    <i data-lucide="quote" class="w-10 h-10 text-[#2C1A11]/10 mb-4"></i>
+                    <p class="text-[#5D4037] italic mb-6 flex-grow">"Lovely place with great parking. The service is quick and the coffee is consistently good."</p>
+                    <div class="mt-auto">
+                        <p class="font-bold text-[#2C1A11]">Grace L.</p>
+                        <p class="text-xs text-[#5D4037]/60">3 weeks ago</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                 <div class="inline-block bg-[#2C1A11] text-[#FDFBF7] px-6 py-2 rounded-full text-sm font-medium">
+                    Overall Rating: <strong>4.6/5.0</strong>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="h-96 w-full relative">
+        <iframe 
+            src="https://maps.google.com/maps?q=4.854070478919009,31.583277484853443&z=15&output=embed"
+            width="100%" 
+            height="100%" 
+            style="border:0" 
+            allowFullScreen="true" 
+            loading="lazy" 
+            title="Location Map"
+            class="transition-all duration-500"
+        ></iframe>
+        <div class="absolute bottom-8 left-8 bg-white p-6 rounded-xl shadow-lg max-w-sm hidden md:block">
+            <h3 class="font-serif font-bold text-xl text-[#2C1A11] mb-2">Visit Us</h3>
+            <p class="text-sm text-[#5D4037]">Kololo, Airport Road, Goshen House.</p>
+            <a href="contact.html" class="mt-4 text-[#D98E2E] text-sm font-bold flex items-center">
+                Get Directions <span class="ml-1">→</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#2C1A11] text-[#FDFBF7] pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- Brand Info -->
+                <div class="space-y-4">
+                    <h3 class="font-serif text-2xl font-bold tracking-wide">Connect Coffee</h3>
+                    <p class="text-[#FDFBF7]/70 text-sm leading-relaxed max-w-xs">
+                        Crafting community through coffee. Experience the finest beans, roasted with care in the heart of Juba.
+                    </p>
+                    <div class="flex space-x-4 pt-2">
+                        <a href="https://www.facebook.com/share/1DT6yL997y/" target="_blank" rel="noopener noreferrer" class="p-2 bg-white/5 rounded-full hover:bg-[#D98E2E] transition-colors">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@connectcoffee_juba?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" class="p-2 bg-white/5 rounded-full hover:bg-[#D98E2E] transition-colors">
+                            <!-- Custom TikTok SVG -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" /></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Contact -->
+                <div class="space-y-6">
+                    <h4 class="font-serif text-lg font-semibold text-[#D98E2E]">Contact Us</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3 text-[#FDFBF7]/80">
+                            <i data-lucide="map-pin" class="w-5 h-5 mt-1 shrink-0 text-[#D98E2E]"></i>
+                            <span class="text-sm">
+                                Kololo, Airport Road, Goshen House Building, Ground Floor,<br />
+                                Juba, South Sudan
+                            </span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-[#FDFBF7]/80">
+                            <i data-lucide="phone" class="w-5 h-5 text-[#D98E2E]"></i>
+                            <a href="tel:+211920389999" class="text-sm hover:text-[#D98E2E]">+211 920 389 999</a>
+                        </div>
+                        <div class="flex items-center space-x-3 text-[#FDFBF7]/80">
+                            <i data-lucide="clock" class="w-5 h-5 text-[#D98E2E]"></i>
+                            <span class="text-sm">Daily: 7:00 AM - 7:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="space-y-6">
+                    <h4 class="font-serif text-lg font-semibold text-[#D98E2E]">Stay Connected</h4>
+                    <p class="text-[#FDFBF7]/70 text-sm">
+                        Subscribe to get latest updates on new roasts and events.
+                    </p>
+                    <form class="flex flex-col space-y-3" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Your email address" class="bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#D98E2E] text-white placeholder-white/40" />
+                        <button class="bg-[#D98E2E] text-[#2C1A11] px-4 py-3 rounded-lg font-bold text-sm hover:bg-[#FFF] transition-colors">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-[#FDFBF7]/40">
+                <p>&copy; <script>document.write(new Date().getFullYear())</script> Connect Coffee Roasters Juba. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-[#FDFBF7]">Privacy Policy</a>
+                    <a href="#" class="hover:text-[#FDFBF7]">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

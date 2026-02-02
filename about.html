@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Connect Coffee Roasters Juba</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#FDFBF7] text-[#2C1A11] font-sans flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-[#FDFBF7]/90 backdrop-blur-md border-b border-[#2C1A11]/10 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2 group">
+                    <div class="p-2 bg-[#2C1A11] rounded-full group-hover:bg-[#D98E2E] transition-colors duration-300">
+                        <i data-lucide="coffee" class="h-6 w-6 text-[#FDFBF7]"></i>
+                    </div>
+                    <span class="font-serif text-xl font-bold text-[#2C1A11] tracking-wide">
+                        Connect Coffee Roasters
+                    </span>
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-sm font-medium text-[#2C1A11]/70 hover:text-[#2C1A11] uppercase tracking-widest">Home</a>
+                    <a href="menu.html" class="text-sm font-medium text-[#2C1A11]/70 hover:text-[#2C1A11] uppercase tracking-widest">Menu</a>
+                    <a href="about.html" class="text-sm font-medium text-[#D98E2E] border-b-2 border-[#D98E2E] uppercase tracking-widest">About</a>
+                    <a href="contact.html" class="text-sm font-medium text-[#2C1A11]/70 hover:text-[#2C1A11] uppercase tracking-widest">Contact</a>
+                    <div class="flex flex-col items-center group">
+                        <a href="tel:+211920389999" class="bg-[#2C1A11] text-[#FDFBF7] px-6 py-2 rounded-full font-medium hover:bg-[#D98E2E] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">Order Now</a>
+                        <a href="tel:+211920389999" class="text-[10px] font-bold text-[#2C1A11] mt-1 tracking-wider hover:text-[#D98E2E] transition-colors">+211 920 389 999</a>
+                    </div>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-[#2C1A11] hover:text-[#D98E2E] focus:outline-none p-2"><i data-lucide="menu" class="h-7 w-7"></i></button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-[#FDFBF7] border-b border-[#2C1A11]/10">
+            <div class="px-4 pt-2 pb-6 space-y-2 shadow-inner">
+                <a href="index.html" class="block px-3 py-3 rounded-md text-base font-medium text-[#2C1A11]/80 hover:bg-[#2C1A11]/5">Home</a>
+                <a href="menu.html" class="block px-3 py-3 rounded-md text-base font-medium text-[#2C1A11]/80 hover:bg-[#2C1A11]/5">Menu</a>
+                <a href="about.html" class="block px-3 py-3 rounded-md text-base font-medium bg-[#2C1A11]/5 text-[#D98E2E]">About</a>
+                <a href="contact.html" class="block px-3 py-3 rounded-md text-base font-medium text-[#2C1A11]/80 hover:bg-[#2C1A11]/5">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow pt-20 bg-[#FDFBF7]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        
+        <!-- Intro -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
+            <div class="space-y-6 order-2 lg:order-1">
+                <h2 class="font-serif text-4xl lg:text-5xl font-bold text-[#2C1A11]">Our Story</h2>
+                <div class="w-24 h-1.5 bg-[#D98E2E]"></div>
+                <p class="text-lg text-[#5D4037] leading-relaxed">
+                    Connect Coffee Roasters Juba was born from a simple passion: to bring world-class specialty coffee to the heart of South Sudan. Located in the vibrant Kololo district, we recognized a need for a space that offered not just exceptional coffee, but a sanctuary for community and connection.
+                </p>
+                <p class="text-lg text-[#5D4037] leading-relaxed">
+                    Our beans are sourced from the finest growers and roasted locally to ensure peak freshness. Every cup we serve is a testament to our dedication to quality, from the bean selection to the final pour.
+                </p>
+            </div>
+            <div class="order-1 lg:order-2 relative">
+                <div class="w-full aspect-[4/5] bg-[#2C1A11] rounded-[3rem] overflow-hidden rotate-2 hover:rotate-0 transition-transform duration-700">
+                    <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/fc0b9b8c19bbe86f1c88ff0a8b3da29e909dc8ae/abou.jpg.png" alt="Connect Coffee Roasters Team" class="w-full h-full object-cover opacity-90" />
+                </div>
+            </div>
+        </div>
+
+        <!-- Mission -->
+        <div class="bg-[#2C1A11] text-[#FDFBF7] rounded-3xl p-12 lg:p-20 text-center relative overflow-hidden mb-24">
+            <div class="relative z-10 max-w-3xl mx-auto space-y-8">
+                <h3 class="font-serif text-3xl md:text-4xl font-bold">More Than Just a Coffee Shop</h3>
+                <p class="text-xl leading-relaxed text-white/80">
+                    "We strive to create an atmosphere where business deals are closed, friendships are forged, and solitary moments are cherished. Connect Coffee is your home away from home."
+                </p>
+            </div>
+             <!-- Abstract circles -->
+            <div class="absolute -top-20 -left-20 w-64 h-64 bg-[#D98E2E] rounded-full blur-3xl opacity-20"></div>
+            <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[#D98E2E] rounded-full blur-3xl opacity-20"></div>
+        </div>
+
+        <!-- Values -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-10 rounded-2xl shadow-sm border-t-4 border-[#D98E2E]">
+                <h4 class="font-serif text-2xl font-bold text-[#2C1A11] mb-4">Quality</h4>
+                <p class="text-[#5D4037]">We never compromise. Our beans are specialty grade, roasted to highlight their unique profiles.</p>
+            </div>
+            <div class="bg-white p-10 rounded-2xl shadow-sm border-t-4 border-[#D98E2E]">
+                <h4 class="font-serif text-2xl font-bold text-[#2C1A11] mb-4">Community</h4>
+                <p class="text-[#5D4037]">We are a hub for Juba’s locals and visitors. A place to meet, work, and relax.</p>
+            </div>
+            <div class="bg-white p-10 rounded-2xl shadow-sm border-t-4 border-[#D98E2E]">
+                <h4 class="font-serif text-2xl font-bold text-[#2C1A11] mb-4">Service</h4>
+                <p class="text-[#5D4037]">Prompt, professional, and friendly. We value your time and your experience.</p>
+            </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#2C1A11] text-[#FDFBF7] pt-16 pb-8 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="space-y-4">
+                    <h3 class="font-serif text-2xl font-bold tracking-wide">Connect Coffee</h3>
+                    <p class="text-[#FDFBF7]/70 text-sm leading-relaxed max-w-xs">Crafting community through coffee. Experience the finest beans, roasted with care in the heart of Juba.</p>
+                </div>
+                 <div class="space-y-6">
+                    <h4 class="font-serif text-lg font-semibold text-[#D98E2E]">Contact Us</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3 text-[#FDFBF7]/80"><i data-lucide="map-pin" class="w-5 h-5 mt-1 text-[#D98E2E]"></i><span class="text-sm">Kololo, Airport Road, Goshen House</span></div>
+                        <div class="flex items-center space-x-3 text-[#FDFBF7]/80"><i data-lucide="phone" class="w-5 h-5 text-[#D98E2E]"></i><a href="tel:+211920389999" class="text-sm">+211 920 389 999</a></div>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <h4 class="font-serif text-lg font-semibold text-[#D98E2E]">Stay Connected</h4>
+                    <p class="text-[#FDFBF7]/70 text-sm">Subscribe to get latest updates.</p>
+                </div>
+            </div>
+            <div class="border-t border-white/10 mt-16 pt-8 text-center text-xs text-[#FDFBF7]/40"><p>&copy; <script>document.write(new Date().getFullYear())</script> Connect Coffee Roasters Juba.</p></div>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
+</body>
+</html>
